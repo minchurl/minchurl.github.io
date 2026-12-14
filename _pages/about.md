@@ -27,7 +27,7 @@ permalink: /
       My resume is available <a href="{{ site.resume_path | relative_url }}" aria-label="here (resume PDF)">here</a>.
       You can find me on <a href="https://github.com/minchurl">GitHub</a> and
       <a href="https://www.linkedin.com/in/minchurl-shin-133283144/">LinkedIn</a>.
-      You can reach me at minchurl001 (at) gmail.com.
+      You can reach me at minchurl001@gmail.com.
     </p>
   </div>
 </div>
