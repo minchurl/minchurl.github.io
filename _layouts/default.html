@@ -6,7 +6,8 @@
     <title>{{ page.title | escape }} · {{ site.title | escape }}</title>
     <meta name="description" content="{{ page.description | default: site.description | escape }}" />
     <link rel="canonical" href="{{ page.url | absolute_url }}" />
-    <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}" />
+    {% assign stylesheet = site.static_files | where: 'path', '/assets/css/site.css' | first %}
+    <link rel="stylesheet" href="{{ stylesheet.path | relative_url }}?v={{ stylesheet.modified_time | date: '%s' }}" />
     {% feed_meta %}
   </head>
   <body>
@@ -19,6 +20,6 @@
         </nav>
       </div>
     </header>
-    <main class="site-width site-main">{{ content }}</main>
+    <main class="site-width site-main{% if page.url == '/' %} site-main--about{% endif %}">{{ content }}</main>
   </body>
 </html>
