@@ -15,7 +15,7 @@ permalink: /
   <div class="about-copy">
     <p>
       Hi, I’m Minchurl Shin, a computer science student at <a href="https://www.kaist.ac.kr/">KAIST</a>.
-      Also, I’m the president of the <a href="https://ucpc.me/en/">Union of Clubs for Programming Contests (UCPC)</a>,
+      Also, I’m the president of the <a href="https://ucpc.me/">Union of Clubs for Programming Contests (UCPC)</a>,
       which runs South Korea's largest student-organized ICPC-style programming contest.
     </p>
     <p>
