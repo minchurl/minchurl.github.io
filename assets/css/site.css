@@ -90,7 +90,7 @@ a:focus-visible {
   padding-block: clamp(2.5rem, 7vw, 5.5rem) 4rem;
 }
 
-.site-main:has(.about) {
+.site-main--about {
   padding-block-start: clamp(1.25rem, 3.5vw, 2.75rem);
 }
 
