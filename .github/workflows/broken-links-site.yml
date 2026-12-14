@@ -24,7 +24,7 @@ jobs:
         env:
           JEKYLL_ENV: production
       - name: Link Checker 🔗
-        uses: lycheeverse/lychee-action@v2.1.0
+        uses: lycheeverse/lychee-action@v2.9.0
         with:
           fail: true
           lycheeVersion: v0.24.2
