@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang }}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ page.title | escape }} · {{ site.title | escape }}</title>
+    <meta name="description" content="{{ page.description | default: site.description | escape }}" />
+    <link rel="canonical" href="{{ page.url | absolute_url }}" />
+    <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}" />
+    {% feed_meta %}
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-width header-inner" lang="en">
+        <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="{{ '/' | relative_url }}" aria-current="{% if page.url == '/' %}page{% else %}false{% endif %}">About</a>
+          <a href="{{ '/blog/' | relative_url }}" aria-current="{% if page.url contains '/blog/' %}location{% else %}false{% endif %}">Blog</a>
+        </nav>
+      </div>
+    </header>
+    <main class="site-width site-main">{{ content }}</main>
+  </body>
+</html>

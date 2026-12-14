@@ -2,9 +2,6 @@
 layout: null
 permalink: /cv/
 title: resume
-nav: true
-nav_order: 2
-nav_url: /assets/pdf/resume.pdf
 sitemap: false
 ---
 
@@ -13,10 +10,10 @@ sitemap: false
   <head>
     <meta charset="utf-8" />
     <title>{{ page.title }}</title>
-    <link rel="canonical" href="{{ page.nav_url | absolute_url }}" />
-    <meta http-equiv="refresh" content="0; url={{ page.nav_url | relative_url }}" />
+    <link rel="canonical" href="{{ site.resume_path | absolute_url }}" />
+    <meta http-equiv="refresh" content="0; url={{ site.resume_path | relative_url }}" />
   </head>
   <body>
-    <p><a href="{{ page.nav_url | relative_url }}">{{ page.title }} (PDF)</a></p>
+    <p><a href="{{ site.resume_path | relative_url }}">{{ page.title }} (PDF)</a></p>
   </body>
 </html>

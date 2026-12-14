@@ -1,28 +1,33 @@
 ---
-layout: about
-title: about
+layout: default
+title: About
 permalink: /
-subtitle: Software Engineer.
-
-profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p> 높은 곳에 올라가는 것을 좋아해요! </p>
-
-announcements:
-  enabled: false
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
 ---
 
-안녕하세요👋 프로그래머🧑‍💻 신민철입니다.
-
-여기에는
-
-1. 제가 공부한 것들 🛠️
-2. 제 생각들 💡
-3. 여행일기 ✈️
-
-를 올릴꺼에요! 만나서 반가워요
+<div class="about">
+  <img
+    class="portrait"
+    src="{{ '/assets/img/prof_pic.jpg' | relative_url }}"
+    alt="Minchurl Shin"
+    width="1299"
+    height="1624"
+  />
+  <div class="about-copy">
+    <p>
+      Hi, I’m Minchurl Shin, a computer science student at <a href="https://www.kaist.ac.kr/">KAIST</a>.
+      Also, I’m the president of the <a href="https://ucpc.me/en/">Union of Clubs for Programming Contests (UCPC)</a>,
+      which runs Korea’s largest student-organized ICPC-style programming contest.
+    </p>
+    <p>
+      I’m interested in understanding how computer systems work and using that understanding to improve performance for specific workloads.
+      <a href="https://static.usenix.org/event/osdi10/tech/full_papers/Beaver.pdf">Facebook’s Haystack</a>
+      is a good example of the kind of systems work I find interesting.
+    </p>
+    <p>
+      My resume is available <a href="{{ site.resume_path | relative_url }}" aria-label="here (resume PDF)">here</a>.
+      You can find me on <a href="https://github.com/minchurl">GitHub</a> and
+      <a href="https://www.linkedin.com/in/minchurl-shin-133283144/">LinkedIn</a>.
+      You can reach me at minchurl (at) gmail.com.
+    </p>
+  </div>
+</div>
