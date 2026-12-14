@@ -24,8 +24,10 @@ jobs:
         env:
           JEKYLL_ENV: production
       - name: Link Checker 🔗
-        uses: lycheeverse/lychee-action@v1.9.0
+        uses: lycheeverse/lychee-action@v2.1.0
         with:
           fail: true
-          # only check local links
-          args: --offline --remap '_site(/?.*)/assets/(.*) _site/assets/$2' --verbose --no-progress '_site/**/*.html'
+          lycheeVersion: v0.24.2
+          args: >-
+            --offline --root-dir '${{ github.workspace }}/_site' --index-files index.html
+            --verbose --no-progress '_site/**/*.html'
