@@ -20,6 +20,8 @@
         </nav>
       </div>
     </header>
-    <main class="site-width site-main{% if page.url == '/' %} site-main--about{% endif %}">{{ content }}</main>
+    <main class="site-width site-main{% if page.url == '/' %} site-main--about{% elsif page.layout == 'blog' %} site-main--blog{% endif %}">
+      {{ content }}
+    </main>
   </body>
 </html>

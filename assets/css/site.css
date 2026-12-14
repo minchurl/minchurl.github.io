@@ -57,8 +57,7 @@ a:focus-visible {
   text-decoration: none;
 }
 
-.site-nav,
-.language-nav {
+.site-nav {
   display: flex;
   align-items: center;
   gap: 1.25rem;
@@ -92,6 +91,19 @@ a:focus-visible {
 
 .site-main--about {
   padding-block-start: clamp(1.25rem, 3.5vw, 2.75rem);
+}
+
+.site-main--blog {
+  padding-block-start: clamp(1.25rem, 4vw, 2.125rem);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 h1 {
@@ -128,36 +140,32 @@ h1 {
   margin-bottom: 0;
 }
 
-.blog-heading {
+.language-nav {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  column-gap: 1.5rem;
-  row-gap: 0.4rem;
-  padding-bottom: 1.25rem;
-  border-bottom: 1px solid var(--line);
-}
-
-.language-nav {
-  gap: 0.8rem;
+  align-items: center;
+  gap: 0.5rem;
   color: var(--muted);
   font-size: 0.875rem;
 }
 
-.language-nav span {
-  margin-inline-end: 0.2rem;
+.language-label {
+  margin-inline-end: 0.25rem;
+  color: var(--ink);
+}
+
+.language-nav a[aria-current="page"] {
+  font-weight: 600;
 }
 
 .post-list {
-  margin: 0;
+  margin: 2rem 0 0;
   padding: 0;
   list-style: none;
 }
 
-.post-list li {
-  padding-block: 1.35rem;
-  border-bottom: 1px solid var(--line);
+.post-list li + li {
+  margin-block-start: 1.5rem;
 }
 
 time {
@@ -167,9 +175,9 @@ time {
 }
 
 .post-list h2 {
-  margin: 0.2rem 0 0;
-  font-size: 1.2rem;
-  font-weight: 600;
+  margin: 0.15rem 0 0;
+  font-size: 1.25rem;
+  font-weight: 500;
   line-height: 1.45;
 }
 
@@ -183,7 +191,7 @@ time {
 }
 
 .empty-state {
-  margin-top: 1.35rem;
+  margin-top: 2rem;
   color: var(--muted);
 }
 

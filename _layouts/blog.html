@@ -2,20 +2,19 @@
 layout: default
 ---
 
-<div class="blog-heading">
-  <h1 lang="en">Blog</h1>
-  <nav class="language-nav" lang="en" aria-label="Blog language">
-    <span>Language</span>
-    <a href="{{ '/blog/' | relative_url }}" hreflang="ko" aria-current="{% if page.lang == 'ko' %}page{% else %}false{% endif %}">Korean</a>
-    <a href="{{ '/blog/en/' | relative_url }}" hreflang="en" aria-current="{% if page.lang == 'en' %}page{% else %}false{% endif %}">English</a>
-  </nav>
-</div>
+<h1 class="visually-hidden" lang="en">Blog</h1>
+<nav class="language-nav" lang="en" aria-label="Blog language">
+  <span class="language-label">Language</span>
+  <a href="{{ '/blog/' | relative_url }}" hreflang="ko" aria-current="{% if page.lang == 'ko' %}page{% else %}false{% endif %}">Korean</a>
+  <span aria-hidden="true">/</span>
+  <a href="{{ '/blog/en/' | relative_url }}" hreflang="en" aria-current="{% if page.lang == 'en' %}page{% else %}false{% endif %}">English</a>
+</nav>
 
 {% assign posts = site.posts | where: 'lang', page.lang %} {% if posts.size > 0 %}
 <ul class="post-list">
   {% for post in posts %}
   <li>
-    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y.%m.%d' }}</time>
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %e, %Y' }}</time>
     <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
   </li>
   {% endfor %}
