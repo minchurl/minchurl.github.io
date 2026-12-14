@@ -11,7 +11,8 @@ profile:
   more_info: >
     <p> 높은 곳에 올라가는 것을 좋아해요! </p>
 
-news: false # includes a list of news items
+announcements:
+  enabled: false
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
