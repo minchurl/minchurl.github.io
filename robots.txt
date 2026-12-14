@@ -1,1 +1,4 @@
-User-agent: * Disallow: Sitemap: https://minchurl.github.io/sitemap.xml
+User-agent: *
+Disallow:
+
+Sitemap: https://minchurl.github.io/sitemap.xml
