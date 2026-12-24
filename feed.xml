@@ -1,1 +1,297 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://minchurl.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://minchurl.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-14T14:35:18+00:00</updated><id>https://minchurl.github.io/feed.xml</id><title type="html">Minchurl Shin</title><subtitle>Computer science student at KAIST interested in computer systems and performance.</subtitle><author><name>Minchurl Shin</name></author></feed>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://minchurl.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://minchurl.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-24T14:44:15+00:00</updated><id>https://minchurl.github.io/feed.xml</id><title type="html">Minchurl Shin</title><subtitle>Computer science student at KAIST interested in computer systems and performance.</subtitle><author><name>Minchurl Shin</name></author><entry xml:lang="en"><title type="html">2026 in Review</title><link href="https://minchurl.github.io/blog/en/2026/review-2026/" rel="alternate" type="text/html" title="2026 in Review" /><published>2026-12-24T03:00:00+00:00</published><updated>2026-12-24T03:00:00+00:00</updated><id>https://minchurl.github.io/blog/en/2026/review-2026-en</id><content type="html" xml:base="https://minchurl.github.io/blog/en/2026/review-2026/"><![CDATA[<p><a href="/blog/2026/review-2026/">한국어</a> · <strong>English</strong></p>
+
+<h2 id="looking-back">Looking back</h2>
+
+<figure>
+  <img src="/assets/img/review26-0.jpg" alt="A happy Sisyphus, quietly pushing his boulder uphill" loading="lazy" style="width:100%;max-height:600px;object-fit:contain" />
+  <figcaption>A happy Sisyphus, quietly pushing his boulder uphill</figcaption>
+</figure>
+
+<blockquote>
+  <p>Don’t overestimate what you can do in a day or underestimate what you can do in a year. — Something I read somewhere</p>
+</blockquote>
+
+<p>Most days, I’d beat myself up thinking, “I didn’t get much done today.” Looking back over the whole year, I’m surprised by how much I did. Here are a few of the memories that still feel vivid.</p>
+
+<h2 id="ucpc-2026">UCPC 2026</h2>
+
+<figure>
+  <img src="/assets/img/review26-1.jpg" alt="My favorite shot from the contest" loading="lazy" style="width:100%;max-height:600px;object-fit:contain" />
+  <figcaption>My favorite shot from the contest</figcaption>
+</figure>
+
+<p>This year I served as president of <a href="https://ucpc.me/">UCPC</a>, a union of 35 competitive programming clubs at 33 universities across Korea. We ran UCPC 2026 with 149 teams in the preliminary round and 60 in the finals.</p>
+
+<p>When I was asked to take the job in the summer of 2025, I saw a chance to give back to the problem-solving community that had done so much for me. I also wanted to put what I’d learned about leadership at Toss Bank into practice. So I said yes.</p>
+
+<p>As president, I represented the union, chaired board meetings, and handled communication with sponsors. I led a team of 11 officers, ran 14 meetings, and sent 420 emails. It got tough at times, but I took real pride in putting on one of Korea’s largest collegiate programming contests. That made the work fun.</p>
+
+<p>My biggest priority was writing down why we made decisions. Organizations can fall apart over internal disputes or a lack of money, but I think the most common thing that goes wrong is that people leave and take the context behind their decisions with them. I asked every officer to keep a record of our major discussions and how we reached decisions on Discord, Google Drive, and elsewhere.</p>
+
+<p>We brought in eight sponsors and spent two days hosting the contest and a seminar at KAIST’s main campus in Daejeon. We even managed to cover lodging and a banquet dinner for participants, a step up from last year. I’d like to tell the full story in a separate post. <a href="https://youtu.be/k4SXvQTDc3Q?si=QeSv783Xyy4VehHR">Watch the UCPC 2026 video</a></p>
+
+<p>It was an honor to work with this team all year.</p>
+
+<ul>
+  <li>장근영 and 이성현 put together a fantastic problem set.</li>
+  <li>이예린 planned every detail of contest operations.</li>
+  <li>강호현 even danced (!) to promote the contest.</li>
+  <li>이종학, our unsung hero, kept the books.</li>
+  <li>오유림 and 정은채, two brilliant designers, gave UCPC its visual identity.</li>
+  <li>이준휘 helped introduce UCPC to international sponsors and audiences.</li>
+  <li>Our advisors, 정우경 and 이종서, helped a first-time president find his way.</li>
+</ul>
+
+<h2 id="the-job-hunt">The job hunt</h2>
+
+<p>“Grad school or a job?” Most science and engineering students wrestle with that question. In my undergraduate admissions interview in the winter of 2019, I said I wanted to be a scholar. I had only a vague idea of what that meant. Competitive programming was my whole world, and I wanted to be the best in theoretical computer science.</p>
+
+<p>In high school I thought you could tell how smart someone was from their college entrance exam scores and algorithm contest results. College showed me just how many ways there are to be good at something. I met people who created value through deep technical knowledge, a gift for communication, or a keen understanding of business.</p>
+
+<p>Which strengths did I want to develop? What kind of work did I want to spend my life doing? I kept turning those questions over during my military service and on my travels through Europe. By June 2026 I still had no answer.</p>
+
+<p>It turned out the answer was close at hand. Running UCPC taught me how much I enjoy working with others toward a shared goal. For now, getting a job felt like a better fit than grad school.</p>
+
+<p>I’m grateful to the people who saw potential in me and invited me to interview at several companies. I landed an internship on the ML Infrastructure team at Moloco. I start January 4.</p>
+
+<p>I think there’s no end to what people want, and that goes for better computing environments too. As AI drives demand for more compute, I expect demand for people who can manage it to grow as well. So I’m betting the first few years of my career on ML infrastructure.</p>
+
+<p>I’m excited to get started. Let’s see if I can hang on to this runaway rocket.</p>
+
+<h2 id="misc">MISC</h2>
+
+<h3 id="classes">Classes</h3>
+
+<p>I took 12 credits in the spring and 13 in the fall. By senior year, I really didn’t feel like going to class anymore. Still, I enjoyed a few courses.</p>
+
+<ul>
+  <li>Special Topics in Political Science. What is democracy? What is minimalist democracy?</li>
+  <li>Computer Architecture. I especially liked cache coherence, enough to pursue it in an independent study.</li>
+  <li>Principles of Accounting and Financial Management. Learning about money is like looking after your health. The more you do it, the better.</li>
+</ul>
+
+<blockquote>
+  <p>Graduates, congratulations on completing what you’ve worked toward for so long, and on the new beginning you make today. Be kind to one another <strong>and to yourselves, and please pass that kindness along to our future selves far down the road.</strong> I’m rooting for you. Congratulations, and thank you. — Professor June Huh, Seoul National University commencement address</p>
+</blockquote>
+
+<p>I’m graduating! KAIST taught me so much, from what an engineer needs to know to how to live as one. Thank you!</p>
+
+<figure>
+  <img src="/assets/img/review26-2.jpg" alt="The place I loved most" loading="lazy" style="width:100%;max-height:600px;object-fit:contain" />
+  <figcaption>The place I loved most</figcaption>
+</figure>
+
+<h3 id="independent-study">Independent study</h3>
+
+<p>For <a href="https://github.com/minchurl/arbiter/">Arbiter</a>, I designed an architecture that uses CXL to reduce cache coherence costs on systems with 24 or more cores. I also designed an algorithm that uses a compiler pass to automatically select objects to place in CXL memory.</p>
+
+<p>I was surprised by how much AI helped with research. I had a great time!</p>
+
+<h3 id="midnight-code-cup">Midnight Code Cup</h3>
+
+<figure>
+  <img src="/assets/img/review26-3.jpg" alt="We were actually in second place here." loading="lazy" style="width:100%;max-height:600px;object-fit:contain" />
+  <figcaption>We were actually in second place here.</figcaption>
+</figure>
+
+<p>A programming contest that lets you use AI! I teamed up with fellow UCPC officers 정우경 and 이예린 to try it out. 우경 pretty much carried us through the qualifiers, and we went all the way to Serbia for the finals.</p>
+
+<p>Our strategy was “Pay to Win.” We figured we could win with Claude Fable, the latest model at the time, and enough compute. We spent about ₩200,000 on Claude Fable and ₩150,000 on AWS.</p>
+
+<p>At first it worked almost too well. My problem involved pitting agents against each other in a game a bit like StarCraft and scoring points based on wins and losses. I think all that compute let us search deep enough. Of course, once we stopped making improvements, we slid right down the leaderboard…</p>
+
+<p>We finished 15th. I finally made it into the Competitive Programming Hall of Fame… and they’ve got me down as <a href="https://cphof.org/profile/mcc:Michurl%20Shin">Michurl Shin</a> lol.</p>
+
+<p>I had a blast. Those 24 hours in the finals were brutal, though!</p>
+
+<h3 id="things-i-read-this-year-that-stuck-with-me">Things I read this year that stuck with me</h3>
+
+<ul>
+  <li><a href="https://siyoung.org/">Oh Siyoung’s blog</a> always gives me ideas.
+    <ul>
+      <li><a href="https://siyoung.org/kr/posts/2019/career-gap-strategy/">A talk on building a career that makes a difference</a>
+        <ul>
+          <li>Even if you improve every day, there’s a huge difference between building on what you learned in one field and scattering your efforts across many.</li>
+          <li>(1 + 0.001)^(365 × 20) vs. 1 + 0.001 × 365 × 20 comes out to roughly 1,475 vs. 8.3. I want to build a career where my growth compounds like that.</li>
+        </ul>
+      </li>
+      <li><a href="https://siyoung.org/kr/posts/2026/enterprise-data-waves/">How enterprise data management has evolved</a> looks at the history of data management.</li>
+    </ul>
+  </li>
+  <li><a href="https://a16z.com/why-software-is-eating-the-world/">Why Software Is Eating the World</a> — It’s still eating the world.</li>
+  <li><a href="https://review.firstround.com/the-25-micro-habits-of-high-impact-managers/">The 25 Micro-Habits of High-Impact Managers</a> on the art of managing.</li>
+  <li><em>Growing Together: The Agile Way</em> still inspires me.</li>
+  <li><a href="https://evan-moon.github.io/posts/">Moon Dongwook’s blog</a> makes me wonder if I’ll ever write this clearly.</li>
+  <li><a href="https://tech.hyperithm.com/cto-challenges">The Challenges of a CTO</a> was a fun read during my time as UCPC president.</li>
+</ul>
+
+<h3 id="crossfit">CrossFit</h3>
+
+<p>I showed up consistently and worked hard. Let’s keep getting stronger!</p>
+
+<ul>
+  <li>Squat: 225lb</li>
+  <li>Deadlift: 275lb</li>
+  <li>Clean &amp; Jerk: 155lb</li>
+  <li>Snatch: 135lb</li>
+</ul>
+
+<h2 id="one-last-thought">One last thought</h2>
+
+<figure>
+  <img src="/assets/img/review26-4.jpg" alt="" loading="lazy" style="width:100%;max-height:600px;object-fit:contain" />
+</figure>
+
+<p>As usual, the hard days outnumbered the good ones. If I shine even a little, it’s thanks to all the people around me who bring out the best in me despite my shortcomings. Next year, I’ll keep quietly pushing that boulder uphill.</p>
+
+<p>As always, with love and respect for them all.</p>
+
+<p>From a café in Chiang Mai.</p>]]></content><author><name>Minchurl Shin</name></author><summary type="html"><![CDATA[한국어 · English]]></summary></entry><entry xml:lang="ko"><title type="html">2026년 회고</title><link href="https://minchurl.github.io/blog/2026/review-2026/" rel="alternate" type="text/html" title="2026년 회고" /><published>2026-12-24T03:00:00+00:00</published><updated>2026-12-24T03:00:00+00:00</updated><id>https://minchurl.github.io/blog/2026/review-2026</id><content type="html" xml:base="https://minchurl.github.io/blog/2026/review-2026/"><![CDATA[<p><strong>한국어</strong> · <a href="/blog/en/2026/review-2026/">English</a></p>
+
+<h2 id="들어가며">들어가며</h2>
+
+<figure>
+  <img src="/assets/img/review26-0.jpg" alt="묵묵히 바위를 밀고 가는 행복한 시지프스" loading="lazy" style="width:100%;max-height:600px;object-fit:contain" />
+  <figcaption>묵묵히 바위를 밀고 가는 행복한 시지프스</figcaption>
+</figure>
+
+<blockquote>
+  <p>하루에 할 수 있는 일을 과대평가하지 말고, 일 년에 할 수 있는 일을 과소평가하지 말자. — 어딘가에서 본 글</p>
+</blockquote>
+
+<p>하루하루 “별로 이룬 게 없네”라고 자책하며 살았지만, 일 년을 돌아보니 정말 많은 것을 이루었다. 강렬한 기억으로 가득했던 올 한 해를 간략하게 회고해 본다.</p>
+
+<h2 id="ucpc-2026">UCPC 2026</h2>
+
+<figure>
+  <img src="/assets/img/review26-1.jpg" alt="대회 사진 중 가장 맘에 드는 사진" loading="lazy" style="width:100%;max-height:600px;object-fit:contain" />
+  <figcaption>대회 사진 중 가장 맘에 드는 사진</figcaption>
+</figure>
+
+<p>올 한 해 동안 33개교 35개 동아리로 구성된 <a href="https://ucpc.me/">전국 대학생 프로그래밍 대회 동아리 연합</a>(이하 전대프연)의 회장으로 활동하였다. 회장으로서 UCPC 2026을 예선 149팀, 본선 60팀 규모로 성공적으로 개최하였다.</p>
+
+<p>2025년 여름, 회장직을 제안받았다. 내가 몸담으며 많은 도움을 받았던 Problem Solving 커뮤니티에 기여할 수 있는 기회이자, 토스뱅크에서 일하며 배운 조직 리더십을 실제 조직 운영에 적용해 볼 수 있는 자리라 생각하여 수락하였다.</p>
+
+<p>회장은 조직의 대표자로서 임원회의를 주관하고, 후원사와의 커뮤니케이션을 책임지는 역할이다. 11명의 임원을 리드하면서 14번의 회의를 진행하였고, 420통의 메일을 발송하였다. 그 과정이 항상 쉽지만은 않았지만, 국내 최대 규모의 대학생 프로그래밍 대회 중 하나를 개최한다는 자부심 덕분에 즐겁게 일할 수 있었다.</p>
+
+<p>회장으로서 조직을 운영하며 가장 중점을 둔 것은 ‘맥락의 보존과 문서화’였다. 내부 갈등, 자금 부족 등 단체가 쇠락하는 요인은 다양하지만, 그중에서도 가장 빈번한 것은 구성원이 바뀌는 과정에서 조직의 맥락이 휘발되는 것이라 생각한다. 이를 방지하기 위해 모든 임원에게 주요 논의 사항과 의사결정 과정을 Discord, Google Drive 등에 체계적으로 기록하도록 주문했다.</p>
+
+<p>총 8개의 후원사를 유치하고, KAIST 대전 본원에서 이틀에 걸쳐 대회와 세미나를 열었다. 참가자 숙박과 저녁 만찬을 지원하는 등 작년보다 한층 발전된 모습으로 UCPC 2026을 개최할 수 있었다. 보다 자세한 이야기는 향후 별도의 글로 풀어내고자 한다. (<a href="https://youtu.be/k4SXvQTDc3Q?si=QeSv783Xyy4VehHR">UCPC 2026 대회 영상</a>)</p>
+
+<p>올 한 해 동안 최고의 임원진과 함께 일할 수 있어 영광이었다.</p>
+
+<ul>
+  <li>최고의 문제셋을 만들어낸 장근영, 이성현.</li>
+  <li>대회 운영의 모든 계획을 세운 이예린.</li>
+  <li>대회 홍보를 위해 춤까지 춘(!) 강호현.</li>
+  <li>전대프연의 회계를 책임진 최고의 언성 히어로, 이종학.</li>
+  <li>전대프연의 시각적 정체성을 만들어낸 최고의 디자이너, 오유림과 정은채.</li>
+  <li>해외 후원사와 외국인들에게도 전대프연을 알리기 위해 노력한 이준휘.</li>
+  <li>그리고 초보 회장에게 나아갈 길을 안내해 준 고문 정우경, 이종서.</li>
+</ul>
+
+<h2 id="취업-준비">취업 준비</h2>
+
+<p>“대학원에 가야 하는가? 취업을 해야 하는가?” 대부분의 이공계생이 가지고 있는 고민이다. 2019년 겨울, 나는 학부 입학 면접에서 막연하게 “학자가 되고 싶다”라고 말했다. Problem Solving이 세상의 전부인 줄 알았던 나는 컴퓨터 이론 분야의 최고가 되고 싶었다.</p>
+
+<p>세상은 넓고도 다양하다. 사람의 똑똑함을 수능 점수와 알고리즘 대회 실적으로 정의할 수 있다고 믿었던 고등학생 시절과 달리, 대학에 와서 마주한 세상에는 정말 다양한 형태의 강함이 존재했다. 기술적 깊이, 커뮤니케이션 능력, 비즈니스에 대한 이해 등 각기 다른 강점을 가진 사람들이 저마다의 방식으로 가치를 만들어내고 있었다.</p>
+
+<p>그렇다면 나는 어떤 강함을 추구하고 싶은가? 어떤 일을 하며 살아가고 싶은가? 군 복무 중에도, 유럽을 여행하면서도 끊임없이 고민했던 질문이다. 2026년 6월이 되어서도 여전히 답을 찾지 못하고 있었다.</p>
+
+<p>오랜 고민에 대한 답은 생각보다 가까운 곳에 있었다. 전대프연을 운영하면서 여러 사람과 함께 하나의 목표를 달성하는 일이 즐겁다는 것을 깨달았다. 지금의 나에게는 대학원보다 취업이 더 잘 맞겠다고 생각했다.</p>
+
+<p>감사하게도 나를 좋게 봐주신 분들 덕분에 여러 곳에서 면접 제의를 받고 채용 프로세스를 진행할 수 있었다. 그중 몰로코 ML Infra 팀의 인턴십에 최종 합격하였고, 1월 4일부터 출근할 예정이다.</p>
+
+<p>나는 사람의 욕심에는 끝이 없다고 믿는다. 더 좋은 컴퓨팅 환경에 대한 욕심 역시 끝이 없을 것이다. AI 시대의 컴퓨팅 수요는 계속해서 증가할 것이며, 이를 다루는 인력에 대한 수요 또한 높아질 것이라 생각한다. 그래서 내 커리어의 초반을 ML Infra에 베팅하기로 했다.</p>
+
+<p>앞으로의 직장 생활이 기대된다. 폭주하는 로켓에 잘 올라타 보자.</p>
+
+<h2 id="misc">MISC</h2>
+
+<h3 id="학업">학업</h3>
+
+<p>봄학기 12학점, 가을학기 13학점을 이수하였다. 마지막 학년인 만큼 강의 듣기가 너무 싫었다. 그럼에도 재미있게 들었던 수업들이 있다.</p>
+
+<ul>
+  <li>정치학특강: 민주주의란 무엇인가? 최소민주주의란 무엇인가?</li>
+  <li>컴퓨터구조: cache coherence 부분이 특히 재미있었다. 개별연구도 이와 관련된 주제로 진행했다.</li>
+  <li>회계원리, 재무관리: 돈에 대한 공부는 건강관리와 같다. 많이 하면 할수록 좋다.</li>
+</ul>
+
+<blockquote>
+  <p>졸업생 여러분, 오래 준비한 완성을 축하하고, 오늘의 새로운 시작을 축하합니다. 서로에게, 그리고 <b>자신에게 친절하시길, 그리고 그 친절을 먼 미래의 우리에게 잘 전달해 주길 바랍니다.</b> 응원합니다. 축하합니다. 감사합니다.  — 허준이 교수, 서울대 졸업식 축사 전문</p>
+</blockquote>
+
+<p>이제 졸업이다. 공학자로서 갖춰야 할 지식부터 공학자로 살아가는 태도까지. 카이스트는 나에게 정말 많은 것을 알려준 곳이다. Thank you!</p>
+
+<figure>
+  <img src="/assets/img/review26-2.jpg" alt="내가 가장 사랑했던 공간" loading="lazy" style="width:100%;max-height:600px;object-fit:contain" />
+  <figcaption>내가 가장 사랑했던 공간</figcaption>
+</figure>
+
+<h3 id="개별연구">개별연구</h3>
+
+<p><a href="https://github.com/minchurl/arbiter/">Arbiter</a>에서 코어가 많은(24개 이상) 환경에서 CXL을 이용해 cache coherence 비용을 줄이는 아키텍처를 설계했다. 컴파일러 패스를 통해 CXL 메모리에 배치할 객체를 자동으로 선정하는 알고리즘도 설계했다.</p>
+
+<p>AI가 연구를 너무 잘 도와주더라. 재미있게 연구했다!</p>
+
+<h3 id="midnight-code-cup">Midnight Code Cup</h3>
+
+<figure>
+  <img src="/assets/img/review26-3.jpg" alt="이때 무려 2등이었다." loading="lazy" style="width:100%;max-height:600px;object-fit:contain" />
+  <figcaption>이때 무려 2등이었다.</figcaption>
+</figure>
+
+<p>AI를 허용하는 프로그래밍 대회라니! 전대프연 임원진인 정우경 형님, 이예린과 함께 이 신기한 대회에 참가했다. 우경이 형의 하드캐리로 예선을 통과하고 세르비아에서 열린 본선까지 다녀왔다.</p>
+
+<p>우리 팀의 전략은 “Pay to Win”이었다. 당시 최신 모델인 Claude Fable과 충분한 컴퓨팅 자원이 있다면 이길 수 있다고 생각했다. Claude Fable에 약 20만 원, AWS 컴퓨팅 자원에 약 15만 원을 썼다.</p>
+
+<p>초반에는 이 전략이 너무 잘 먹혔다. 내가 맡은 문제는 스타크래프트와 비슷한 게임에서 에이전트끼리 대결하여 승패에 따라 점수를 얻는 문제였다. 컴퓨팅 파워가 좋은 덕분에 search depth를 충분히 확보할 수 있었던 것 같다. 물론 이후로 개선을 하지 않으니 순위가 쭉쭉 내려가더라…</p>
+
+<p>최종 15위로 대회를 마무리했다. 드디어 CPHOF에 등재…! 근데 Michurl Shin으로 되어 있다 ㅋㅋ <a href="https://cphof.org/profile/mcc:Michurl%20Shin">https://cphof.org/profile/mcc:Michurl Shin</a></p>
+
+<p>정말 재미있었던 대회였다. 물론 24시간 본선은 정말 힘들었지만!</p>
+
+<h3 id="올해-인상-깊게-읽은-글">올해 인상 깊게 읽은 글</h3>
+
+<ul>
+  <li><a href="https://siyoung.org/">오시영 블로그</a>: 언제나 영감을 주는 글들
+    <ul>
+      <li><a href="https://siyoung.org/kr/posts/2019/career-gap-strategy/">발표: 차이를 만드는 커리어 굴리기</a>
+        <ul>
+          <li>매일 성장하더라도 한 분야에서 일관되게 성장하는 것과 산발적으로 성장하는 것 사이에는 큰 차이가 있다.</li>
+          <li>(1 + 0.001)^(365 × 20) vs. 1 + 0.001 × 365 × 20 = 약 1,475 vs. 8.3. 이처럼 성장이 복리로 쌓이는 커리어를 만들어 가고 싶다.</li>
+        </ul>
+      </li>
+      <li><a href="https://siyoung.org/kr/posts/2026/enterprise-data-waves/">기업용 데이터 관리의 시대적 흐름</a>: 데이터에 관하여.</li>
+    </ul>
+  </li>
+  <li><a href="https://a16z.com/why-software-is-eating-the-world/">Why Software Is Eating the World?</a>: it is still eating the world.</li>
+  <li><a href="https://review.firstround.com/the-25-micro-habits-of-high-impact-managers/">The 25 Micro-Habits of High-Impact Managers</a>: Art of managing</li>
+  <li>함께 자라기: 애자일로 가는 길: 여전히 영감을 주는 글</li>
+  <li><a href="https://evan-moon.github.io/posts/">문동욱님 블로그</a>: 언젠간 나도 이런 명료한 글을 쓸 수 있을까?</li>
+  <li><a href="https://tech.hyperithm.com/cto-challenges">CTO의 챌린지</a>: 전대프연 회장으로 활동하며 즐겁게 읽었던 글</li>
+</ul>
+
+<h3 id="크로스핏">크로스핏</h3>
+
+<p>꾸준히, 열심히 했다. 성장하자!</p>
+
+<ul>
+  <li>Squat: 225lb</li>
+  <li>Deadlift: 275lb</li>
+  <li>Clean &amp; Jerk: 155lb</li>
+  <li>Snatch: 135lb</li>
+</ul>
+
+<h2 id="마치며">마치며</h2>
+
+<figure>
+  <img src="/assets/img/review26-4.jpg" alt="" loading="lazy" style="width:100%;max-height:600px;object-fit:contain" />
+</figure>
+
+<p>늘 그렇듯 좋은 날보다는 힘든 날이 많다. 그럼에도 불구하고 부족한 나를 빛나게 해주는 수많은 주변 사람들이 있기에 미약하게라도 빛날 수 있다 생각한다. 내년에도 묵묵히 돌을 밀어 올려 보자.</p>
+
+<p>언제나 그러했듯 그들에게 사랑과 존경을 담아.</p>
+
+<p>치앙마이의 어느 카페에서.</p>]]></content><author><name>Minchurl Shin</name></author><summary type="html"><![CDATA[한국어 · English]]></summary></entry></feed>
