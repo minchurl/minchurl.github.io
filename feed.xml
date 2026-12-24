@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://minchurl.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://minchurl.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-24T14:47:20+00:00</updated><id>https://minchurl.github.io/feed.xml</id><title type="html">Minchurl Shin</title><subtitle>Computer science student at KAIST interested in computer systems and performance.</subtitle><author><name>Minchurl Shin</name></author><entry xml:lang="en"><title type="html">2026 in Review</title><link href="https://minchurl.github.io/blog/en/2026/review-2026/" rel="alternate" type="text/html" title="2026 in Review" /><published>2026-12-24T03:00:00+00:00</published><updated>2026-12-24T03:00:00+00:00</updated><id>https://minchurl.github.io/blog/en/2026/review-2026-en</id><content type="html" xml:base="https://minchurl.github.io/blog/en/2026/review-2026/"><![CDATA[<p><a href="/blog/2026/review-2026/">한국어</a> · <strong>English</strong></p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://minchurl.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://minchurl.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-24T14:47:44+00:00</updated><id>https://minchurl.github.io/feed.xml</id><title type="html">Minchurl Shin</title><subtitle>Computer science student at KAIST interested in computer systems and performance.</subtitle><author><name>Minchurl Shin</name></author><entry xml:lang="en"><title type="html">2026 in Review</title><link href="https://minchurl.github.io/blog/en/2026/review-2026/" rel="alternate" type="text/html" title="2026 in Review" /><published>2026-12-24T03:00:00+00:00</published><updated>2026-12-24T03:00:00+00:00</updated><id>https://minchurl.github.io/blog/en/2026/review-2026-en</id><content type="html" xml:base="https://minchurl.github.io/blog/en/2026/review-2026/"><![CDATA[<p><a href="/blog/2026/review-2026/">한국어</a> · <strong>English</strong></p>
 
 <h2 id="looking-back">Looking back</h2>
 
@@ -33,13 +33,13 @@
 <p>It was an honor to work with this team all year.</p>
 
 <ul>
-  <li>장근영 and 이성현 put together a fantastic problem set.</li>
-  <li>이예린 planned every detail of contest operations.</li>
-  <li>강호현 even danced (!) to promote the contest.</li>
-  <li>이종학, our unsung hero, kept the books.</li>
-  <li>오유림 and 정은채, two brilliant designers, gave UCPC its visual identity.</li>
-  <li>이준휘 helped introduce UCPC to international sponsors and audiences.</li>
-  <li>Our advisors, 정우경 and 이종서, helped a first-time president find his way.</li>
+  <li>Geunyeong Jang and Seonghyeon Lee put together a fantastic problem set.</li>
+  <li>Yerin Lee planned every detail of contest operations.</li>
+  <li>Hohyeon Kang even danced (!) to promote the contest.</li>
+  <li>Jonghak Lee, our unsung hero, kept the books.</li>
+  <li>Yurim Oh and Eunchae Jung, two brilliant designers, gave UCPC its visual identity.</li>
+  <li>Junhwi Lee helped introduce UCPC to international sponsors and audiences.</li>
+  <li>Our advisors, Wookyung Jung and Jongseo Lee, helped a first-time president find his way.</li>
 </ul>
 
 <h2 id="the-job-hunt">The job hunt</h2>
@@ -94,7 +94,7 @@
   <figcaption>We were actually in second place here.</figcaption>
 </figure>
 
-<p>A programming contest that lets you use AI! I teamed up with fellow UCPC executives 정우경 and 이예린 to try it out. 우경 pretty much carried us through the qualifiers, and we went all the way to Serbia for the finals.</p>
+<p>A programming contest that lets you use AI! I teamed up with fellow UCPC executives Wookyung Jung and Yerin Lee to try it out. Wookyung pretty much carried us through the qualifiers, and we went all the way to Serbia for the finals.</p>
 
 <p>Our strategy was “Pay to Win.” We figured we could win with Claude Fable, the latest model at the time, and enough compute. We spent about ₩200,000 on Claude Fable and ₩150,000 on AWS.</p>
 
