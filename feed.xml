@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://minchurl.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://minchurl.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-24T14:55:31+00:00</updated><id>https://minchurl.github.io/feed.xml</id><title type="html">Minchurl Shin</title><subtitle>Computer science student at KAIST interested in computer systems and performance.</subtitle><author><name>Minchurl Shin</name></author><entry xml:lang="en"><title type="html">2026 in Review</title><link href="https://minchurl.github.io/blog/en/2026/review-2026/" rel="alternate" type="text/html" title="2026 in Review" /><published>2026-12-24T03:00:00+00:00</published><updated>2026-12-24T03:00:00+00:00</updated><id>https://minchurl.github.io/blog/en/2026/review-2026-en</id><content type="html" xml:base="https://minchurl.github.io/blog/en/2026/review-2026/"><![CDATA[<p><a href="/blog/2026/review-2026/">한국어</a> · <strong>English</strong></p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://minchurl.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://minchurl.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-24T14:57:01+00:00</updated><id>https://minchurl.github.io/feed.xml</id><title type="html">Minchurl Shin</title><subtitle>Computer science student at KAIST interested in computer systems and performance.</subtitle><author><name>Minchurl Shin</name></author><entry xml:lang="en"><title type="html">2026 in Review</title><link href="https://minchurl.github.io/blog/en/2026/review-2026/" rel="alternate" type="text/html" title="2026 in Review" /><published>2026-12-24T03:00:00+00:00</published><updated>2026-12-24T03:00:00+00:00</updated><id>https://minchurl.github.io/blog/en/2026/review-2026-en</id><content type="html" xml:base="https://minchurl.github.io/blog/en/2026/review-2026/"><![CDATA[<p><a href="/blog/2026/review-2026/">한국어</a> · <strong>English</strong></p>
 
 <h2 id="looking-back">Looking back</h2>
 
@@ -120,7 +120,7 @@
   </li>
   <li><a href="https://a16z.com/why-software-is-eating-the-world/">Why Software Is Eating the World</a> — It’s still eating the world.</li>
   <li><a href="https://review.firstround.com/the-25-micro-habits-of-high-impact-managers/">The 25 Micro-Habits of High-Impact Managers</a> on the art of managing.</li>
-  <li><em>Growing Together: The Agile Way</em> still inspires me.</li>
+  <li><a href="https://product.kyobobook.co.kr/detail/S000001033071"><em>Growing Together: The Agile Way</em></a> still inspires me.</li>
   <li><a href="https://evan-moon.github.io/posts/">Moon Dongwook’s blog</a> makes me wonder if I’ll ever write this clearly.</li>
   <li><a href="https://tech.hyperithm.com/cto-challenges">The Challenges of a CTO</a> was a fun read during my time as UCPC president.</li>
 </ul>
@@ -268,7 +268,7 @@
   </li>
   <li><a href="https://a16z.com/why-software-is-eating-the-world/">Why Software Is Eating the World?</a>: it is still eating the world.</li>
   <li><a href="https://review.firstround.com/the-25-micro-habits-of-high-impact-managers/">The 25 Micro-Habits of High-Impact Managers</a>: Art of managing</li>
-  <li>함께 자라기: 애자일로 가는 길: 여전히 영감을 주는 글</li>
+  <li><a href="https://product.kyobobook.co.kr/detail/S000001033071">함께 자라기: 애자일로 가는 길</a>: 여전히 영감을 주는 글</li>
   <li><a href="https://evan-moon.github.io/posts/">문동욱님 블로그</a>: 언젠간 나도 이런 명료한 글을 쓸 수 있을까?</li>
   <li><a href="https://tech.hyperithm.com/cto-challenges">CTO의 챌린지</a>: 전대프연 회장으로 활동하며 즐겁게 읽었던 글</li>
 </ul>
